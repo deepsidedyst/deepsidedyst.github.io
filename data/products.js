@@ -5,7 +5,7 @@ window.DSD_PRODUCTS = [
     "category": "Synth",
     "kind": "Wavetable synth",
     "accent": "#00ff66",
-    "status": "hidden",
+    "status": "available",
     "price": 9.99,
     "currency": "USD",
     "buyUrl": "https://deepsidedyst99.gumroad.com/l/CROSSFIRE",
