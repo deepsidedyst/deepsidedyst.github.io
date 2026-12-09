@@ -3,7 +3,9 @@
   "use strict";
 
   var SITE = window.DSD_SITE || {};
-  var ALL = (window.DSD_PRODUCTS || []).filter(function (p) { return p.status !== "hidden"; });
+  // a product with "publishAt" (ISO date) stays hidden until that moment
+  function isPublished(p) { return p.status !== "hidden" && !(p.publishAt && Date.now() < Date.parse(p.publishAt)); }
+  var ALL = (window.DSD_PRODUCTS || []).filter(isPublished);
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function $(sel, root) { return (root || document).querySelector(sel); }
