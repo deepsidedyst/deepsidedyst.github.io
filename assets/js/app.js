@@ -28,7 +28,7 @@
     if (isBuyable(p)) return '<a class="' + cls + '" href="' + esc(p.buyUrl) + '" rel="noopener">Buy now &middot; ' + esc(priceText(p)) + "</a>";
     return '<span class="' + cls + '" aria-disabled="true">Coming soon</span>';
   }
-  function productUrl(p) { return "product.html?id=" + encodeURIComponent(p.id); }
+  function productUrl(p) { return encodeURIComponent(p.id) + ".html"; }
 
   /* ---------- shared ---------- */
   function fillShared() {
@@ -63,6 +63,7 @@
 
   /* ---------- product ---------- */
   function setMeta(p) {
+    if (document.body.getAttribute("data-id")) return;   // static page: head already built by tools/build_sitemap.py
     document.title = p.name + " — " + p.kind + " | DEEPSIDEDYST";
     var d = p.summary || p.tagline;
     var m = $('meta[name="description"]'); if (m) m.setAttribute("content", d);
@@ -77,6 +78,7 @@
       operatingSystem: (p.os || []).join(", "), description: d, image: base ? base + "/" + p.image : p.image, brand: { "@type": "Brand", name: "DEEPSIDEDYST" } };
     if (typeof p.price === "number") ld.offers = { "@type": "Offer", price: p.price, priceCurrency: p.currency || "USD" };
     if (isBuyable(p) && ld.offers) { ld.offers.url = p.buyUrl; ld.offers.availability = "https://schema.org/InStock"; }
+    if ($('script[type="application/ld+json"]')) return;
     var s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
   }
 
@@ -100,8 +102,10 @@
   function renderProduct() {
     var root = $("#product");
     if (!root) return;
-    var id = new URLSearchParams(location.search).get("id");
+    var id = document.body.getAttribute("data-id") || new URLSearchParams(location.search).get("id");
     var p = ALL.filter(function (x) { return x.id === id; })[0];
+    // old links (product.html?id=...) go to the product's own page
+    if (p && !document.body.getAttribute("data-id")) { location.replace(productUrl(p)); return; }
     if (!p) {
       document.title = "Not found | DEEPSIDEDYST";
       root.innerHTML = '<div class="prose"><h1>Not found</h1><p>This tool does not exist or is not public yet.</p><p><a class="btn" href="index.html">All plugins</a></p></div>';

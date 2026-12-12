@@ -7,7 +7,8 @@ Los pagos **no** pasan por la web. Cada botón **BUY NOW** abre directamente tu 
 ```
 deepsidedyst-web/
 ├── index.html          Portada + catálogo
-├── product.html        Página de cada plugin  →  product.html?id=crossfire
+├── product.html        Plantilla de las fichas (los enlaces viejos product.html?id=... redirigen)
+├── crossfire.html …    Una página por plugin, GENERADA: python tools/build_sitemap.py
 ├── legal.html          Licencias, privacidad y contacto
 ├── 404.html
 ├── data/
@@ -63,7 +64,7 @@ El botón BUY NOW solo se activa si `status` es `"available"` **y** `buyUrl` emp
 
 | Campo | Qué es |
 |---|---|
-| `id` | Nombre corto en minúsculas, sin espacios. Es la dirección: `product.html?id=este-id` |
+| `id` | Nombre corto en minúsculas, sin espacios. Es la dirección: `este-id.html` (después de cambiar products.js ejecuta `python tools/build_sitemap.py`) |
 | `name` | Nombre en MAYÚSCULAS |
 | `category` | Tipo para los filtros (Synth, Instrument, Analyzer…). Si pones uno nuevo, aparece solo |
 | `kind` | Texto pequeño encima del nombre |
