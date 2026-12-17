@@ -211,5 +211,70 @@ window.DSD_PRODUCTS = [
         }
       ]
     }
+  },
+  {
+    "id": "gooly",
+    "name": "GOOLY",
+    "category": "Instrument",
+    "kind": "Melodic accents",
+    "accent": "#ff3a2c",
+    "status": "available",
+    "price": 2.99,
+    "currency": "USD",
+    "buyUrl": "https://deepsidedyst99.gumroad.com/l/uhjrek",
+    "tagline": "37 melodic accents for trap, drill and R&B. Hold a note: your key, your tempo.",
+    "summary": "Instrument of 37 produced melodic accents in 4 categories, every one in all 12 minor keys, locked to your tempo.",
+    "description": [
+      "GOOLY is a VST3 instrument of melodic accents for trap, drill and R&B. Accents are those small gestures you drop at one exact spot in the beat: a glassy burst at the top of the loop, an echoing whistle, a bell that warps right before the drop.",
+      "Pick an accent with the mouse, then play a note: it sounds while you hold it and stops when you let go. The note picks the minor key and the accent follows your project tempo without changing pitch.",
+      "100% original synthesis: no third-party samples inside. Royalty-free for your songs and beats, commercial use included."
+    ],
+    "features": [
+      "37 accents in 4 categories: BITE, HOWL, ICE and SMOKE",
+      "All 12 minor keys for every accent, rendered at source quality (444 sounds)",
+      "Hold-to-play: sounds while you hold the note, silent when you let go",
+      "Follows your DAW tempo automatically, without changing pitch",
+      "Filter, Space, Drive and Volume knobs",
+      "Near-instant loading when you switch accents",
+      "Particle wolf interface that barks with every note",
+      "Royalty-free sounds, commercial use included"
+    ],
+    "formats": [
+      "VST3"
+    ],
+    "os": [
+      "Windows (64-bit)"
+    ],
+    "osNote": "macOS version not available yet.",
+    "thumb": "assets/img/products/gooly-thumb.webp",
+    "image": "assets/img/products/gooly-cover.webp",
+    "gallery": [
+      {
+        "src": "assets/img/products/gooly-cover.webp",
+        "alt": "GOOLY main screen, BITE category"
+      },
+      {
+        "src": "assets/img/products/gooly-howl.webp",
+        "alt": "GOOLY HOWL category"
+      },
+      {
+        "src": "assets/img/products/gooly-ice.webp",
+        "alt": "GOOLY ICE category"
+      },
+      {
+        "src": "assets/img/products/gooly-smoke.webp",
+        "alt": "GOOLY SMOKE category"
+      }
+    ],
+    "demo": {
+      "type": "audio",
+      "tracks": [
+        {
+          "src": "assets/media/gooly-37-accents.mp3",
+          "title": "All 37 accents, one by one",
+          "tag": "ACCENTS"
+        }
+      ]
+    }
   }
 ];
