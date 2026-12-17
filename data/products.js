@@ -216,7 +216,7 @@ window.DSD_PRODUCTS = [
     "id": "gooly",
     "name": "GOOLY",
     "category": "Instrument",
-    "kind": "Melodic accents",
+    "kind": "37 designed accents",
     "accent": "#ff3a2c",
     "status": "available",
     "price": 2.99,
