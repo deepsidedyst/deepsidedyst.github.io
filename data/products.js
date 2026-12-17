@@ -222,18 +222,20 @@ window.DSD_PRODUCTS = [
     "price": 2.99,
     "currency": "USD",
     "buyUrl": "https://deepsidedyst99.gumroad.com/l/uhjrek",
-    "tagline": "37 melodic accents for trap, drill and R&B. Hold a note: your key, your tempo.",
+    "tagline": "37 designed accents for trap, drill and R&B. Play them like a piano: your key, your tempo, chords included.",
     "summary": "Instrument of 37 produced melodic accents in 4 categories, every one in all 12 minor keys, locked to your tempo.",
     "description": [
       "GOOLY is a VST3 instrument of melodic accents for trap, drill and R&B. Accents are those small gestures you drop at one exact spot in the beat: a glassy burst at the top of the loop, an echoing whistle, a bell that warps right before the drop.",
-      "Pick an accent with the mouse, then play a note: it sounds while you hold it and stops when you let go. The note picks the minor key and the accent follows your project tempo without changing pitch.",
+      "Pick an accent with the mouse, then play: it sounds while you hold the note and stops when you let go. The keyboard works like a piano, one semitone per key, from 3 octaves down to 3 octaves up, and you can play up to 8 notes at once for harmonies. Every octave follows your project tempo.",
       "100% original synthesis: no third-party samples inside. Royalty-free for your songs and beats, commercial use included."
     ],
     "features": [
       "37 accents in 4 categories: BITE, HOWL, ICE and SMOKE",
       "All 12 minor keys for every accent, rendered at source quality (444 sounds)",
+      "Plays like a piano: continuous keyboard, up to 3 octaves up or down",
+      "Up to 8 notes at once for harmonies and chords",
       "Hold-to-play: sounds while you hold the note, silent when you let go",
-      "Follows your DAW tempo automatically, without changing pitch",
+      "Follows your DAW tempo automatically, in every octave",
       "Filter, Space, Drive and Volume knobs",
       "Near-instant loading when you switch accents",
       "Particle wolf interface that barks with every note",
