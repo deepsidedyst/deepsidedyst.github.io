@@ -25,7 +25,7 @@
   }
   function buyButton(p, cls) {
     cls = "btn" + (cls ? " " + cls : "");
-    if (isBuyable(p)) return '<a class="' + cls + '" href="' + esc(p.buyUrl) + '" rel="noopener">Buy now &middot; ' + esc(priceText(p)) + "</a>";
+    if (isBuyable(p)) return '<a class="' + cls + '" href="' + esc(p.buyUrl) + '" rel="noopener">' + (p.price === 0 ? "Download &middot; Free" : "Buy now &middot; " + esc(priceText(p))) + "</a>";
     return '<span class="' + cls + '" aria-disabled="true">Coming soon</span>';
   }
   function productUrl(p) { return encodeURIComponent(p.id) + ".html"; }

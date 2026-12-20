@@ -278,5 +278,70 @@ window.DSD_PRODUCTS = [
         }
       ]
     }
+  },
+  {
+    "id": "nephila",
+    "name": "NEPHILA",
+    "category": "Effect",
+    "kind": "Free granular reverb",
+    "accent": "#8f7bff",
+    "status": "available",
+    "price": 0,
+    "currency": "USD",
+    "buyUrl": "https://deepsidedyst99.gumroad.com/l/NEPHILA",
+    "tagline": "Free granular reverb. Your sound woven into a web of shimmering grains, then frozen in place.",
+    "summary": "Granular reverb with three modes (CRYSTAL, SHADOW, FOG) and FREEZE, around a thermal spider that reacts to every knob. Free.",
+    "description": [
+      "NEPHILA is a free granular reverb VST3. It slices your sound into hundreds of tiny grains and weaves them into a cloud that shines, darkens or turns into mist.",
+      "A thermal spider lives at the center of the interface and reacts to every knob: it glows, sways, leaves a trail and shifts from cold blue to heat. Hit FREEZE and whatever is playing becomes an endless cloud to play on top of.",
+      "Free forever. Everything you make with NEPHILA is yours, commercial use included."
+    ],
+    "features": [
+      "Six knobs: SILK, TANGLE, SHINE, DRIFT, DECAY and MIX",
+      "CRYSTAL mode: bright, with a ghost one octave up",
+      "SHADOW mode: dark, reversed grains one octave down",
+      "FOG mode: dense mist, no pitch change",
+      "FREEZE: holds the sound in an endless cloud",
+      "Animated thermal spider that reacts to every control",
+      "Resizable window",
+      "Works on vocals, synths, guitars, pianos or whole buses"
+    ],
+    "formats": [
+      "VST3"
+    ],
+    "os": [
+      "Windows (64-bit)"
+    ],
+    "osNote": "macOS version not available yet. Needs a graphics card with OpenGL 3.2.",
+    "thumb": "assets/img/products/nephila-thumb.webp",
+    "image": "assets/img/products/nephila-cover.webp",
+    "gallery": [
+      {
+        "src": "assets/img/products/nephila-cover.webp",
+        "alt": "NEPHILA in CRYSTAL mode"
+      },
+      {
+        "src": "assets/img/products/nephila-shadow.webp",
+        "alt": "NEPHILA in SHADOW mode"
+      },
+      {
+        "src": "assets/img/products/nephila-fog.webp",
+        "alt": "NEPHILA in FOG mode"
+      },
+      {
+        "src": "assets/img/products/nephila-freeze.webp",
+        "alt": "NEPHILA with FREEZE on"
+      }
+    ],
+    "demo": {
+      "type": "audio",
+      "tracks": [
+        {
+          "src": "assets/media/nephila-demo.mp3",
+          "title": "Dry, CRYSTAL, SHADOW, FOG, FREEZE",
+          "tag": "DEMO"
+        }
+      ]
+    }
   }
 ];
