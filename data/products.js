@@ -408,5 +408,71 @@ window.DSD_PRODUCTS = [
         }
       ]
     }
+  },
+  {
+    "id": "supriser",
+    "name": "SUPRISER",
+    "category": "Effect",
+    "kind": "Free build-up FX",
+    "accent": "#ff2a1a",
+    "status": "available",
+    "price": 0,
+    "currency": "USD",
+    "buyUrl": "https://deepsidedyst99.gumroad.com/l/SUPRISER",
+    "tagline": "Free build-ups for EDM and techno. Raise TENSION, pull it down hard, hit the drop.",
+    "summary": "One-knob build-up FX: filter, noise, pitch, stutter and echo rise together, and the DROP cuts clean when you pull TENSION down. 8 presets. Free.",
+    "description": [
+      "SUPRISER is a free VST3 effect for build-ups before the drop. One control, TENSION, drives filter, noise, pitch, tempo-synced stutter and echo all at once.",
+      "Raise it or automate it through the build-up, then pull it to 0 suddenly: the DROP cuts clean at that exact moment. Lower it slowly and the effect just fades out. Or press RISE for an automatic build-up that starts on the next bar.",
+      "On screen, a car in a thermal camera speeds up with your track's tension and shoots off on the drop.",
+      "Free forever. Everything you make with SUPRISER is yours, commercial use included."
+    ],
+    "features": [
+      "TENSION: one control for the whole build-up, made to automate",
+      "Auto DROP: pull TENSION to 0 suddenly for a clean cut",
+      "RISE: automatic 1 to 16-bar build-up that starts on the next bar",
+      "MIDI: hold a note to build up, release it to drop",
+      "8 presets, from CLASSIC RISER to SUPRISER MAX",
+      "ADVANCED: FILTER, WASH, PITCH, STUTTER, NOISE, CURVE, GAP, OUTPUT, LENGTH",
+      "Thermal car animation driven by your track",
+      "Zero latency"
+    ],
+    "formats": [
+      "VST3"
+    ],
+    "os": [
+      "Windows (64-bit)"
+    ],
+    "osNote": "macOS version not available yet.",
+    "image": "assets/img/products/supriser-cover.webp",
+    "thumb": "assets/img/products/supriser-thumb.webp",
+    "gallery": [
+      {
+        "src": "assets/img/products/supriser-cover.webp",
+        "alt": "SUPRISER building up tension"
+      },
+      {
+        "src": "assets/img/products/supriser-tension.webp",
+        "alt": "SUPRISER at full tension"
+      },
+      {
+        "src": "assets/img/products/supriser-negative.webp",
+        "alt": "SUPRISER thermal car in negative"
+      },
+      {
+        "src": "assets/img/products/supriser-advanced.webp",
+        "alt": "SUPRISER with ADVANCED open"
+      }
+    ],
+    "demo": {
+      "type": "audio",
+      "tracks": [
+        {
+          "src": "assets/media/supriser-demo.mp3",
+          "title": "Dry, then all 8 presets with RISE and DROP",
+          "tag": "DEMO"
+        }
+      ]
+    }
   }
 ];
