@@ -343,5 +343,70 @@ window.DSD_PRODUCTS = [
         }
       ]
     }
+  },
+  {
+    "id": "psychrome",
+    "name": "PSYCHROME",
+    "category": "Effect",
+    "kind": "Voice-bending echo",
+    "accent": "#ff2a3a",
+    "status": "available",
+    "price": 0.99,
+    "currency": "USD",
+    "buyUrl": "https://deepsidedyst99.gumroad.com/l/PSYCHROME",
+    "tagline": "Your voice stays clean. The echoes bend, shift and come back changed.",
+    "summary": "Vocal echo whose repeats change pitch, formant and color, with reverse, lo-fi, chorus and tone on the echoes, MOTION and 15 presets.",
+    "description": [
+      "PSYCHROME is a voice-bending echo VST3. Your voice stays clean with zero latency; what changes are the echoes: they shift pitch in semitone steps, change formant, turn robot or alien, play in reverse, get dirty like an old sampler and spin around the stereo field.",
+      "They change instantly: turn a knob and the echoes already ringing follow it. A chrome creature with a red blade lives in the interface: it draws its sword when you open it, then the blade glows with the echoes and the face with your voice.",
+      "Everything you make with PSYCHROME is yours, commercial use included."
+    ],
+    "features": [
+      "PITCH (-12 to +12 semitones) and FORMANT on the echoes only",
+      "TRANSPOSE, ROBOT and ALIEN characters",
+      "Synced TIME, FEEDBACK, WARP (pitch staircase), MELT and SWIRL",
+      "Echo cards: REVERSE, AGE (8-bit, 12-bit, tape), CHORUS and TONE",
+      "MOTION: drag a knob's edge to move it with a synced LFO, your voice or at random",
+      "15 ready presets",
+      "Zero latency, low CPU",
+      "Resizable window"
+    ],
+    "formats": [
+      "VST3"
+    ],
+    "os": [
+      "Windows (64-bit)"
+    ],
+    "osNote": "macOS version not available yet.",
+    "thumb": "assets/img/products/psychrome-thumb.webp",
+    "image": "assets/img/products/psychrome-cover.webp",
+    "gallery": [
+      {
+        "src": "assets/img/products/psychrome-cover.webp",
+        "alt": "PSYCHROME interface with the chrome creature"
+      },
+      {
+        "src": "assets/img/products/psychrome-rnb.webp",
+        "alt": "PSYCHROME echo cards: REVERSE, AGE, CHORUS, TONE"
+      },
+      {
+        "src": "assets/img/products/psychrome-controls.webp",
+        "alt": "PSYCHROME PITCH, FORMANT and MIX"
+      },
+      {
+        "src": "assets/img/products/psychrome-lofi.webp",
+        "alt": "PSYCHROME with the LO-FI SOUL preset"
+      }
+    ],
+    "demo": {
+      "type": "audio",
+      "tracks": [
+        {
+          "src": "assets/media/psychrome-presets-demo.mp3",
+          "title": "A dry vocal, then all 15 presets",
+          "tag": "DEMO"
+        }
+      ]
+    }
   }
 ];
