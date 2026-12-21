@@ -350,10 +350,10 @@ window.DSD_PRODUCTS = [
     "category": "Effect",
     "kind": "Voice-bending echo",
     "accent": "#ff2a3a",
-    "status": "available",
+    "status": "soon",
     "price": 0.99,
     "currency": "USD",
-    "buyUrl": "https://deepsidedyst99.gumroad.com/l/PSYCHROME",
+    "buyUrl": "",
     "tagline": "Your voice stays clean. The echoes bend, shift and come back changed.",
     "summary": "Vocal echo whose repeats change pitch, formant and color, with reverse, lo-fi, chorus and tone on the echoes, MOTION and 15 presets.",
     "description": [
