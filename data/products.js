@@ -159,13 +159,13 @@ window.DSD_PRODUCTS = [
     "summary": "Vocal instrument with 50 presets of real vocals in 10 categories, plus a granular engine and a voice modifier.",
     "description": [
       "ADSPRINT is a vocal instrument for your beats. Load a preset, press a key and you get a produced vocal phrase, in the key of that note and at your project tempo.",
-      "Version 1.1 ships with ADSPRINT TAKES: 50 presets built from real sung takes, with breaths, runs, long tones and spoken words, heavily processed with echo clouds, phone and radio lines, low filters and more. It adds GRAIN, a granular engine, and VOICE, a voice modifier.",
+      "Version 1.1.1 ships with ADSPRINT TAKES: 50 presets built from real sung takes, with breaths, runs, long tones and spoken words, heavily processed with echo clouds, phone and radio lines, low filters and more. It adds GRAIN, a granular engine, and VOICE, a voice modifier.",
       "The vocals come from the VocalSet dataset (Wilkins, Seetharaman, Wahl, Pardo, 2018), licensed under CC BY 4.0. Royalty-free for your songs and beats, commercial use included."
     ],
     "features": [
       "50 presets of real vocals in 10 categories: VELVET, NIGHTCALL, UNDERTOW, NEBULA, AFTERGLOW, MIRAGE, OBSIDIAN, RUST, SHRAPNEL and CHROME",
-      "3 variations per preset (A / B / C): another singer, scale and processing",
-      "All 12 keys in every preset: the key you press picks the key",
+      "3 variations per preset (A / B / C): another take and processing",
+      "All 12 keys in every preset: press the minor key of your beat (for a major beat, its relative minor)",
       "Loops lock to your DAW tempo and bar automatically",
       "GRAIN: granular engine with grain cloud, freeze and shimmer",
       "VOICE: formant, hard tune, harmonies, stutter and robot",
