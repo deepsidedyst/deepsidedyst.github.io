@@ -414,5 +414,85 @@ window.DSD_PRODUCTS = [
         }
       ]
     }
+  },
+  {
+    "id": "slink",
+    "name": "SLINK",
+    "category": "Instrument",
+    "kind": "808 line instrument",
+    "accent": "#e6f03a",
+    "status": "available",
+    "price": 4.99,
+    "currency": "USD",
+    "buyUrl": "https://deepsidedyst99.gumroad.com/l/SLINK",
+    "tagline": "One key plays the whole 808 line.",
+    "summary": "Hold one key and SLINK plays a full four-bar 808 line in the key of your song. 128 preset patterns in 16 groups, or drag in your own 808.",
+    "description": [
+      "SLINK is an 808 instrument that plays the whole line for you. Hold one key and it plays a full four-bar 808 pattern, in the key of your song and at your project tempo. Change the key you hold and the line moves with it.",
+      "There are 128 preset patterns in 16 groups, and most of them leave plenty of space. Pick CLEAN, DIRTY or BROKEN, or drag in your own 808: SLINK finds its note, tunes it and saves the sample inside your project.",
+      "On screen, a panther changes stride on every note. Everything you make with SLINK is yours, commercial use included."
+    ],
+    "features": [
+      "128 preset patterns, four bars each",
+      "16 groups: SPACE, TRAP, BOUNCE, DARK, DRILL, R&B, HOOD, RAGE, CHORDS, PLUGG, MEMPHIS, DETROIT, JERSEY, PHONK, CLOUD, LATIN",
+      "Follows your song key: 12 notes, major or minor",
+      "Locked to your project tempo",
+      "CLEAN, DIRTY and BROKEN: three flavors of the same 808",
+      "Drag in your own 808 (WAV, AIFF, FLAC, OGG, MP3): tuned automatically and saved in the project",
+      "Slides where the pattern asks for them, or by overlapping two notes",
+      "Resizable window, zero latency"
+    ],
+    "formats": [
+      "VST3"
+    ],
+    "os": [
+      "Windows (64-bit)"
+    ],
+    "osNote": "macOS version not available yet.",
+    "thumb": "assets/img/products/slink-thumb.webp",
+    "image": "assets/img/products/slink-cover.webp",
+    "gallery": [
+      {
+        "src": "assets/img/products/slink-cover.webp",
+        "alt": "SLINK playing DRILL SLIDE"
+      },
+      {
+        "src": "assets/img/products/slink-menu.webp",
+        "alt": "SLINK pattern menu with its 16 groups"
+      },
+      {
+        "src": "assets/img/products/slink-slide.webp",
+        "alt": "SLINK during a slide"
+      },
+      {
+        "src": "assets/img/products/slink-your-808.webp",
+        "alt": "Dropping your own 808 into SLINK"
+      }
+    ],
+    "demo": {
+      "type": "audio",
+      "tracks": [
+        {
+          "src": "assets/media/slink-low-step.mp3",
+          "title": "LOW STEP · DIRTY",
+          "tag": "TRAP"
+        },
+        {
+          "src": "assets/media/slink-drill-slide.mp3",
+          "title": "DRILL SLIDE · DIRTY",
+          "tag": "DRILL"
+        },
+        {
+          "src": "assets/media/slink-tunnel.mp3",
+          "title": "TUNNEL · BROKEN",
+          "tag": "PHONK"
+        },
+        {
+          "src": "assets/media/slink-four-doors.mp3",
+          "title": "FOUR DOORS · CLEAN",
+          "tag": "CHORDS"
+        }
+      ]
+    }
   }
 ];
