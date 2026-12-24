@@ -449,7 +449,7 @@ window.DSD_PRODUCTS = [
       "Windows (64-bit)"
     ],
     "osNote": "macOS version not available yet.",
-    "thumb": "assets/img/products/slink-thumb.webp",
+    "thumb": "assets/img/products/slink-panther.webp",
     "image": "assets/img/products/slink-cover.webp",
     "gallery": [
       {
